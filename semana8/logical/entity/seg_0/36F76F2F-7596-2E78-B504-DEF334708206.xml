@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="36F76F2F-7596-2E78-B504-DEF334708206" name="CATEGORIA">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:51 UTC</createdTime>
+<generatorID>BCEB6981-1D2A-991A-D5F5-D3B16BD414B6</generatorID>
+<ownerDesignName>semana8</ownerDesignName>
+<engineerTo>
+<item key="2AB10E1A-768C-1718-17A1-BCC00AEE1D32" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID CATEGORIA" id="F4C42FEA-433B-3EE2-E2C5-12DD280DD93D">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:51 UTC</createdTime>
+<generatorID>92E44291-E439-578A-E81D-1C749012324D</generatorID>
+<ownerDesignName>semana8</ownerDesignName>
+<engineerTo>
+<item key="2AB10E1A-768C-1718-17A1-BCC00AEE1D32" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,3,0</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NOMBRE CATEGORIA" id="A513C4B7-D13D-CE98-BDDD-C2586676B905">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:51 UTC</createdTime>
+<generatorID>DA0BEC7A-6FF3-2347-FB82-D39E397561F4</generatorID>
+<ownerDesignName>semana8</ownerDesignName>
+<engineerTo>
+<item key="2AB10E1A-768C-1718-17A1-BCC00AEE1D32" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 BYTE</dataTypeSize>
+<ownDataTypeParameters>50 BYTE,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="58584BB4-6253-F025-0445-063771E82A73" name="PK CATEGORIA">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:51 UTC</createdTime>
+<generatorID>F11BB0A9-5560-3951-D502-E93E4264B123</generatorID>
+<ownerDesignName>semana8</ownerDesignName>
+<engineerTo>
+<item key="2AB10E1A-768C-1718-17A1-BCC00AEE1D32" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>F4C42FEA-433B-3EE2-E2C5-12DD280DD93D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

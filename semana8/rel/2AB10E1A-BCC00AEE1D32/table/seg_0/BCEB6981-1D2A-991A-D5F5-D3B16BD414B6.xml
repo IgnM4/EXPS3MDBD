@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BCEB6981-1D2A-991A-D5F5-D3B16BD414B6" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="CATEGORIA">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>CATEGORIA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>678E23C0-108A-1415-65E7-39670C9E0E6A</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_CATEGORIA" id="92E44291-E439-578A-E81D-1C749012324D">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>CATEGORIA</sourceObjSchema>
+<sourceObjName>ID_CATEGORIA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>A790A0EF-1459-8020-6129-70F93B3E1680</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,3,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOMBRE_CATEGORIA" id="DA0BEC7A-6FF3-2347-FB82-D39E397561F4">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>CATEGORIA</sourceObjSchema>
+<sourceObjName>NOMBRE_CATEGORIA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>38FEDE6C-F246-6BE3-D4A8-6B0B9001570D</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 BYTE</dataTypeSize>
+<ownDataTypeParameters>50 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F11BB0A9-5560-3951-D502-E93E4264B123" name="PK_CATEGORIA">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_CATEGORIA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>D6F299D6-B925-EDD6-7D9B-BEA4C08A11DC</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="92E44291-E439-578A-E81D-1C749012324D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FE011EA1-B33A-9C25-574A-8990E7633B5D" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="PK_CATEGORIA">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_CATEGORIA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>61770509-4871-936C-2645-FB1306199F87</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="92E44291-E439-578A-E81D-1C749012324D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

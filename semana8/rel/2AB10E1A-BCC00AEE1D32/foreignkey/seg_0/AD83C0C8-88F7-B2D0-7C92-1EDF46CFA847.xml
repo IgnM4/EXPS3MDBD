@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="AD83C0C8-88F7-B2D0-7C92-1EDF46CFA847" containerWithKeyObject="48ED1AD8-B0C9-6C37-8C17-1740857B1D02" localFKIndex="BB6475BE-0FE9-3749-12C1-37243C810A1B" name="FK_VENTA_MEDIO_PAGO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>FK_VENTA_MEDIO_PAGO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>BAE9B312-3896-7502-A3FE-C032A047EC61</importedID>
+<referredTableLongName>PRY2204_S8.MEDIO_PAGO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>6522795B-1BEB-12EA-70AE-D378A8FF39DD</referredTableID>
+<keyObject>583D2295-9FC7-C398-551A-4CB2CB996877</keyObject>
+<referredKeyID>583D2295-9FC7-C398-551A-4CB2CB996877</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_MPAGO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

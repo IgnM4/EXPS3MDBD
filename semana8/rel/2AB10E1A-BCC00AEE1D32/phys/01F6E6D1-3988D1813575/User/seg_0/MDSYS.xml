@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<UserOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UserOraclev10g" name="MDSYS" directorySegmentName="seg_0" id="MDSYS">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjName>MDSYS</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:33:23 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>231CA2C1-7E8B-6E35-FFEE-FD9DBE7B9716</schemaObject>
+<nullInstance>true</nullInstance>
+<storableNullInstance>true</storableNullInstance>
+</UserOraclev10g>

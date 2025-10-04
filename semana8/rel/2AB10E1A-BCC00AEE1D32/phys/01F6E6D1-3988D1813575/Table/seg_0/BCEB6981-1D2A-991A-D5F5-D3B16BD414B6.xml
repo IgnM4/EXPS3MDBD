@@ -1,0 +1,50 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="CATEGORIA" directorySegmentName="seg_0" id="BCEB6981-1D2A-991A-D5F5-D3B16BD414B6">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>B3CCD5C3-699C-148E-B249-FDA08FE432B9</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ID_CATEGORIA" id="92E44291-E439-578A-E81D-1C749012324D">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="NOMBRE_CATEGORIA" id="DA0BEC7A-6FF3-2347-FB82-D39E397561F4">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_CATEGORIA" id="FE011EA1-B33A-9C25-574A-8990E7633B5D">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<segment>06EC9495-BEE1-0D7A-4914-54D158445EF4</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_CATEGORIA" id="F11BB0A9-5560-3951-D502-E93E4264B123">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<segment>06EC9495-BEE1-0D7A-4914-54D158445EF4</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+<existingIndex>FE011EA1-B33A-9C25-574A-8990E7633B5D</existingIndex>
+<indexSegment>06EC9495-BEE1-0D7A-4914-54D158445EF4</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

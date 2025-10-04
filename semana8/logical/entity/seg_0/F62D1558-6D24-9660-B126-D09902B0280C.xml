@@ -1,0 +1,51 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F62D1558-6D24-9660-B126-D09902B0280C" name="ADMINISTRATIVO">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:51 UTC</createdTime>
+<generatorID>CE9CC6FD-CAF9-ED82-1720-223D3DD1E323</generatorID>
+<ownerDesignName>semana8</ownerDesignName>
+<engineerTo>
+<item key="2AB10E1A-768C-1718-17A1-BCC00AEE1D32" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID EMPLEADO" id="FBF3DB0A-381A-C8F0-CCC3-50173534DA72">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:51 UTC</createdTime>
+<generatorID>20520D6E-5B03-984F-84D2-8A64A7C81A12</generatorID>
+<ownerDesignName>semana8</ownerDesignName>
+<engineerTo>
+<item key="2AB10E1A-768C-1718-17A1-BCC00AEE1D32" value="true"/>
+</engineerTo>
+<referedAttribute>EAEBE80C-D825-21B2-DD1C-E381A8573BE4</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A2E8B9FA-BE66-DB05-CCA2-FBE9DA22F07F" name="PK ADMINISTRATIVO">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:51 UTC</createdTime>
+<generatorID>BBAAA5AF-156B-75ED-7524-2233741FA980</generatorID>
+<ownerDesignName>semana8</ownerDesignName>
+<engineerTo>
+<item key="2AB10E1A-768C-1718-17A1-BCC00AEE1D32" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>FBF3DB0A-381A-C8F0-CCC3-50173534DA72</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<SchemaObject class="oracle.dbtools.crest.model.design.relational.SchemaObject" name="MDSYS" directorySegmentName="seg_0" id="231CA2C1-7E8B-6E35-FFEE-FD9DBE7B9716">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>06E0B60D-2A3D-DC10-299D-1FEBBC78CEC6</importedID>
+</SchemaObject>

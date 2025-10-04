@@ -1,0 +1,184 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="48ED1AD8-B0C9-6C37-8C17-1740857B1D02" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="VENTA">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>VENTA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>94A61D36-D5CD-255A-F397-9716384E1478</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_VENTA" id="FEEC2AA1-36F1-770A-3BD7-C97111B5D85F">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>VENTA</sourceObjSchema>
+<sourceObjName>ID_VENTA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>22840BEE-7660-3FF3-991A-5996D79A757C</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,8,0</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementStartWith>5050</autoIncrementStartWith>
+<autoIncrementIncrementBy>3</autoIncrementIncrementBy>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="FECHA_VENTA" id="EB3A2B61-5827-856C-FA9D-225D31C62D75">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>VENTA</sourceObjSchema>
+<sourceObjName>FECHA_VENTA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>789B351A-F51D-4749-0626-4F33E084172C</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TOTAL_VENTA" id="129D81D0-8040-1ABB-0435-0646DCE69019">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>VENTA</sourceObjSchema>
+<sourceObjName>TOTAL_VENTA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>55393344-390A-365F-D5D9-979D12B3F045</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,10,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COD_MPAGO" id="4023CE18-28E8-AF4A-11E1-7D8B2020AD48">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>VENTA</sourceObjSchema>
+<sourceObjName>COD_MPAGO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>8630A149-29BC-29A8-FE64-78EFC68DA275</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,3,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AD83C0C8-88F7-B2D0-7C92-1EDF46CFA847" referredColumn="49848E33-27C1-4DF5-F0D2-0D21D6440F4B"/>
+</associations>
+</Column>
+<Column name="COD_EMPLEADO" id="0AE664F4-A16A-0AC5-C3A3-D02E289494AC">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>VENTA</sourceObjSchema>
+<sourceObjName>COD_EMPLEADO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>D473ADC2-5EF9-C0A6-26B2-D390A21E4AF0</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,6,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0EB490D5-F7D7-1ABE-95F6-5F5675340013" referredColumn="C5E40752-4506-F5EE-8BBE-B84C27766912"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="613126A5-FCEF-9D4B-3E31-28F458440459" name="PK_VENTA">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_VENTA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>2AA50C18-1069-EE4C-62F5-2B015C1E8141</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FEEC2AA1-36F1-770A-3BD7-C97111B5D85F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7C7FB007-46CE-9EB7-89D6-FBD95CE1E9DC" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="IX_VENTA_EMPLEADO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>IX_VENTA_EMPLEADO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>0E73AB68-6D62-C234-524C-B1F755465922</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0AE664F4-A16A-0AC5-C3A3-D02E289494AC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8F6AB30E-A1B7-5ECD-8860-248EB060915A" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="IX_VENTA_MPAGO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>IX_VENTA_MPAGO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>E86323A4-B430-BC22-AA7C-04F1DC281F8C</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4023CE18-28E8-AF4A-11E1-7D8B2020AD48"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9F0D72E5-C2DA-8297-2E0B-8E359794E447" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="PK_VENTA">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_VENTA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>93364072-4DD7-31AF-E120-95967F09B015</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FEEC2AA1-36F1-770A-3BD7-C97111B5D85F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9DCD00D5-6C91-FEB7-5F8B-70336D33EF1F" name="FK_VENTA_EMPLEADO">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0AE664F4-A16A-0AC5-C3A3-D02E289494AC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BB6475BE-0FE9-3749-12C1-37243C810A1B" name="FK_VENTA_MEDIO_PAGO">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4023CE18-28E8-AF4A-11E1-7D8B2020AD48"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

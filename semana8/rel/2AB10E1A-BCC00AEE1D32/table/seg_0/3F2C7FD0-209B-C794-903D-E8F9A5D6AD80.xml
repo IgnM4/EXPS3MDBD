@@ -1,0 +1,271 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3F2C7FD0-209B-C794-903D-E8F9A5D6AD80" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="PRODUCTO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PRODUCTO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>E92DBA10-E6E1-DEB2-D8DA-3C462D7CEC21</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_PRODUCTO" id="B99C5791-90D2-F4F1-31EC-96162C03E31B">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRODUCTO</sourceObjSchema>
+<sourceObjName>ID_PRODUCTO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>C70761A7-1292-87FE-955F-C17964FF422F</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,6,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOMBRE_PRODUCTO" id="4B09CE10-3FFC-6E4D-B498-B2F641121297">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRODUCTO</sourceObjSchema>
+<sourceObjName>NOMBRE_PRODUCTO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>8F70721E-6E79-A7E4-5320-2714D90F2A7D</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>120 BYTE</dataTypeSize>
+<ownDataTypeParameters>120 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PRECIO_UNITARIO" id="50248B64-11BC-82C3-6C75-7173145107D1">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRODUCTO</sourceObjSchema>
+<sourceObjName>PRECIO_UNITARIO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>E2300F09-B898-8A3A-55F7-CDAF0C71EBA1</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ORIGEN_NACIONAL" id="08A209A7-7838-431A-7C1B-0700D0759135">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRODUCTO</sourceObjSchema>
+<sourceObjName>ORIGEN_NACIONAL</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>730C515E-AEAD-A8B6-C985-A0B8087BE282</importedID>
+<constraintName>CK_PRODUCTO_ORIGEN</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;N&apos;" description=""/>
+<valueDef value="&apos;S&apos;" description=""/>
+</listOfValues>
+<defaultValue>&apos;S&apos;</defaultValue>
+<ownDataTypeParameters>1 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="STOCK_MINIMO" id="9A7059AB-1721-7139-E4B0-579063C75013">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRODUCTO</sourceObjSchema>
+<sourceObjName>STOCK_MINIMO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>CE08DA14-F4FE-24D9-5F51-FEB91114B47D</importedID>
+<constraintName>CK_PRODUCTO_STOCK_MIN</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="stock_minimo &gt;= 3"/>
+<implementationDef dbType="Oracle Database 21c" definition="stock_minimo &gt;= 3"/>
+</checkConstraint>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,5,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ACTIVO" id="92A765AD-F96A-B0C4-C7D5-1F0D34E19B1F">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRODUCTO</sourceObjSchema>
+<sourceObjName>ACTIVO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>48655F92-14C7-1918-F7A7-C2A01B41D7C5</importedID>
+<constraintName>CK_PRODUCTO_ACTIVO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;N&apos;" description=""/>
+<valueDef value="&apos;S&apos;" description=""/>
+</listOfValues>
+<defaultValue>&apos;S&apos;</defaultValue>
+<ownDataTypeParameters>1 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COD_MARCA" id="EB233430-0F67-D75D-49E8-DE2C570CFDBA">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRODUCTO</sourceObjSchema>
+<sourceObjName>COD_MARCA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>043F2885-B454-D8D5-03ED-345D0765F546</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,3,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DC9F154D-5EB7-9EA3-30CF-B589AE00AE10" referredColumn="76C3F622-CB5C-DFB4-2E0C-E012A695A322"/>
+</associations>
+</Column>
+<Column name="COD_CATEGORIA" id="50606B8E-5F12-7126-66C8-EBB2AE31EB98">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRODUCTO</sourceObjSchema>
+<sourceObjName>COD_CATEGORIA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>74897E31-B30E-B5E4-1A04-A757EB840D92</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,3,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="976B5588-3278-F431-D178-4AC46B01B64B" referredColumn="92E44291-E439-578A-E81D-1C749012324D"/>
+</associations>
+</Column>
+<Column name="COD_PROVEEDOR" id="02912372-C8D8-4D00-5915-C3DCC601716D">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRODUCTO</sourceObjSchema>
+<sourceObjName>COD_PROVEEDOR</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>C97728F0-1BC5-A8E3-6E65-C9E130217106</importedID>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,5,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0B3F1869-D0A7-9106-168A-892FEB118019" referredColumn="9DD0FA45-2608-769A-5A8F-239C6A27C0AF"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F2DDA5B9-AB54-93EE-3F55-AE1DC085E8B4" name="PK_PRODUCTO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_PRODUCTO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>BAB821E0-7711-C3D4-BA1F-F1D6E6AF6481</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B99C5791-90D2-F4F1-31EC-96162C03E31B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9745C205-ABFE-2CFE-B905-818BD8D0423D" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="IX_PROD_CATEGORIA">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>IX_PROD_CATEGORIA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>2438E704-0B58-D4AD-FD69-CFA015A4AC63</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="50606B8E-5F12-7126-66C8-EBB2AE31EB98"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="785D26F0-F665-A367-4FEA-4C3875EC189F" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="IX_PROD_MARCA">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>IX_PROD_MARCA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>92561C24-326B-8A9A-F12B-168211059D50</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EB233430-0F67-D75D-49E8-DE2C570CFDBA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="96E35289-1366-EE97-56CD-2E82C19C0638" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="PK_PRODUCTO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_PRODUCTO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>C7E0A877-F45D-8280-57C6-299E7DCE4E1A</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B99C5791-90D2-F4F1-31EC-96162C03E31B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="31911146-17BC-602C-C5C7-12FC46CE0DEA" name="FK_PRODUCTO_CATEGORIA">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="50606B8E-5F12-7126-66C8-EBB2AE31EB98"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7ED66913-02FD-7A71-FEF7-6F57A92CF7B9" name="FK_PRODUCTO_MARCA">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EB233430-0F67-D75D-49E8-DE2C570CFDBA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AF9D8560-51AF-D4E9-8056-574680F05AD7" name="FK_PRODUCTO_PROVEEDOR">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="02912372-C8D8-4D00-5915-C3DCC601716D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

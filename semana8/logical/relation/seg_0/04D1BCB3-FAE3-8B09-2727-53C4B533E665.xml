@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_EMPLEADO_AFP" directorySegmentName="seg_0" id="04D1BCB3-FAE3-8B09-2727-53C4B533E665">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:51 UTC</createdTime>
+<generatorID>B69F7B45-C8CA-5ADF-6EC1-DD78279C686A</generatorID>
+<ownerDesignName>semana8</ownerDesignName>
+<engineerTo>
+<item key="2AB10E1A-768C-1718-17A1-BCC00AEE1D32" value="true"/>
+</engineerTo>
+<sourcePk>D54A4074-394E-2F24-C664-DB2EBCEEB552</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>C8C13B0C-04CA-D48E-EE10-146433EA941C</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>2FEDABE4-B356-1DB9-1969-08624228DCCE</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

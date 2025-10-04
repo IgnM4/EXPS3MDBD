@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="733246A9-1012-B5A4-0B06-E33D5F11BCC1" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="VENDEDOR">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>VENDEDOR</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>304810EE-C35B-372D-27DE-8DD7722D1ED1</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_EMPLEADO" id="65F1C8C1-0DE2-A4DD-8E89-A608D5059143">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>VENDEDOR</sourceObjSchema>
+<sourceObjName>ID_EMPLEADO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>C3B4933C-18E8-403A-4FB1-BE63F167E998</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,6,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="92AD4D30-7EF2-F07A-13E1-399350E88E31" referredColumn="C5E40752-4506-F5EE-8BBE-B84C27766912"/>
+</associations>
+</Column>
+<Column name="COMISION_VENTA" id="75D52120-CDEE-90AA-B0A7-E1D7991A5CA3">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>VENDEDOR</sourceObjSchema>
+<sourceObjName>COMISION_VENTA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>0656053A-6762-6E02-98C0-E43A7F4BEB07</importedID>
+<constraintName>CK_VENDEDOR_COMISION_RANGO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,5,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>0</beginValue>
+<endValue>0.25</endValue>
+</rangeDef>
+</listOfRanges>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="894CE412-216E-E238-C6B8-EDBC6B50BB64" name="PK_VENDEDOR">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_VENDEDOR</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>CC476AC6-F261-E06F-8774-2D97C4316764</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="65F1C8C1-0DE2-A4DD-8E89-A608D5059143"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AF5146AB-D3CD-DC42-5F30-C4FC0CDE4508" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="PK_VENDEDOR">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_VENDEDOR</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>BA1CED78-C592-DFBE-75E6-9CAE26EFD4FB</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="65F1C8C1-0DE2-A4DD-8E89-A608D5059143"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8F8C0B2A-FB6A-081D-7C9C-F2C60E0E330B" name="FK_VENDEDOR_EMPLEADO">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="65F1C8C1-0DE2-A4DD-8E89-A608D5059143"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

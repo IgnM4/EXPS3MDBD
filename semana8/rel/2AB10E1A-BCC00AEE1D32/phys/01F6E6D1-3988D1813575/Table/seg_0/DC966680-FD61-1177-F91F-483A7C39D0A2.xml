@@ -1,0 +1,111 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="PROVEEDOR" directorySegmentName="seg_0" id="DC966680-FD61-1177-F91F-483A7C39D0A2">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>B3CCD5C3-699C-148E-B249-FDA08FE432B9</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="EMAIL" id="66328BCE-7DB8-D8CA-E5D0-84EBED1219E9">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="NOMBRE_PROVEEDOR" id="8CD86E31-D407-A0B0-CF2F-E8F1098B9291">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_PROVEEDOR" id="9DD0FA45-2608-769A-5A8F-239C6A27C0AF">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="DIRECCION" id="A35C5229-EBED-18E0-05F9-D14818F1980B">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TELEFONO" id="AB33D5C3-190D-1D17-3B4B-BB05EEAB7DFD">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COD_COMUNA" id="AD9524BB-F49B-C6C8-2B42-9B1570F69DA7">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RUT_PROVEEDOR" id="F8C0DD78-76F3-3125-78EC-2CA66FDDAC5F">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_PROVEEDOR" id="7ED5CEFE-6280-3195-0D28-2A6162D81DFC">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<segment>06EC9495-BEE1-0D7A-4914-54D158445EF4</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_PROV_COMUNA" id="A34C9CFA-780B-25D6-ABE3-27D978B8FDBA">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<segment>06EC9495-BEE1-0D7A-4914-54D158445EF4</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="UN_PROVEEDOR_EMAIL" id="D213D179-323C-EB10-C14B-E9FD4224C669">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<segment>06EC9495-BEE1-0D7A-4914-54D158445EF4</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_PROVEEDOR_COMUNA" id="7386EAC2-8537-DFF8-382F-FDB9D85C32BB">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_PROVEEDOR" id="8A9E1B8F-7A62-4E70-F146-9C76623A17B3">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<segment>06EC9495-BEE1-0D7A-4914-54D158445EF4</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+<existingIndex>7ED5CEFE-6280-3195-0D28-2A6162D81DFC</existingIndex>
+<indexSegment>06EC9495-BEE1-0D7A-4914-54D158445EF4</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="UN_PROVEEDOR_EMAIL" id="1652FE29-DF89-9EA9-7A14-935463D55437">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<segment>06EC9495-BEE1-0D7A-4914-54D158445EF4</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+<existingIndex>D213D179-323C-EB10-C14B-E9FD4224C669</existingIndex>
+<indexSegment>06EC9495-BEE1-0D7A-4914-54D158445EF4</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

@@ -1,0 +1,70 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="COMUNA" directorySegmentName="seg_0" id="D3F0B07F-B5FE-8EFC-D4AD-B2430E62260E">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>B3CCD5C3-699C-148E-B249-FDA08FE432B9</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="NOM_COMUNA" id="76CC3B3A-DA9E-F95A-DFB8-856F9BC7B402">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_COMUNA" id="79FE30CE-7FD7-0757-8FE0-F998248838DC">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COD_REGION" id="AA3369E7-D772-148E-F54B-264C477065E4">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_COMUNA_REGION" id="216D638B-8B73-7835-85EB-4726B92348E0">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<segment>06EC9495-BEE1-0D7A-4914-54D158445EF4</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_COMUNA" id="299E1AB3-25C4-40F3-8B8D-D681FD7ADFC4">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<segment>06EC9495-BEE1-0D7A-4914-54D158445EF4</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_COMUNA_REGION" id="5570ADB5-CDFF-98E8-3A9D-44A4F3398946">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_COMUNA" id="701282A8-B749-D172-EF6E-76CDEFDDE5B1">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<segment>06EC9495-BEE1-0D7A-4914-54D158445EF4</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+<existingIndex>299E1AB3-25C4-40F3-8B8D-D681FD7ADFC4</existingIndex>
+<indexSegment>06EC9495-BEE1-0D7A-4914-54D158445EF4</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

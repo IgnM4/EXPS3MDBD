@@ -1,0 +1,168 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="EMPLEADO" directorySegmentName="seg_0" id="82D8DB54-8460-B2DA-767A-94137E18DBDE">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>E2F8E182-212C-4279-3AA9-A37E7CB5C697</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="RUT_EMPLEADO" id="01B118E0-C770-81A6-46C5-64321E1DB8D3">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FECHA_CONTRATACION" id="1AA828A2-F2B7-6114-03DD-AAB40C625D57">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SUELDO_BASE" id="24978B48-7DA3-E480-CF49-13595FC11025">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COD_SALUD" id="3243DEA6-2A39-C5FC-007E-6D56D7D0A125">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="BONO_JEFATURA" id="45CADFA0-1793-EFC3-AD16-362999607C3B">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ACTIVO" id="5843BAB9-873E-CF91-8626-135834B64863">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<defaultValue>&apos;S&apos;</defaultValue>
+</ColumnProxy>
+<ColumnProxy name="APELLIDO_MATERNO" id="5D60CD7B-1BAD-E8D7-9F62-D12CB8A12E55">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COD_EMPLEADO" id="61D0357B-FB9B-749B-4887-615BC8455C84">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="APELLIDO_PATERNO" id="630A5CC2-3A34-84C6-F071-10162DCAE7DB">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="NOMBRE_EMPLEADO" id="85052B2C-F652-6891-BFDC-0E6F18C80C9C">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_EMPLEADO" id="C5E40752-4506-F5EE-8BBE-B84C27766912">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COD_AFP" id="CA046E4B-5C3E-7BE4-2261-A8F7AD58D415">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TIPO_EMPLEADO" id="EA1052C7-346F-A3C1-B0B1-207744806FE0">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_EMP_JEFE" id="0C9C18F6-2C93-577A-9F68-2CC9669B649B">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<segment>2AC1C294-A223-2E64-2D76-B17BD11C3DDD</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_EMP_AFP" id="2C5E1412-8D8E-A72F-8BA7-0AAC89750299">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<segment>2AC1C294-A223-2E64-2D76-B17BD11C3DDD</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="UQ_EMPLEADO_RUT" id="7D0D74B7-15A9-CD57-ECD0-A0EF55D9DAAF">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<segment>2AC1C294-A223-2E64-2D76-B17BD11C3DDD</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_EMPLEADO" id="8772D7AE-95AC-C1C9-4F0E-04B597E56BC1">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<segment>2AC1C294-A223-2E64-2D76-B17BD11C3DDD</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_EMP_SALUD" id="E5BD52CE-7B3A-0679-B200-3308EBB6B26E">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<segment>2AC1C294-A223-2E64-2D76-B17BD11C3DDD</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_EMPLEADO_AFP" id="427EA205-EA83-B699-1711-240A05C50BFF">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_EMPLEADO_JEFE" id="812CEE66-7043-4D80-67FC-5E9102A240DE">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_EMPLEADO_SALUD" id="D8216676-DC7B-5544-8FB0-696B4DBF6272">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_EMPLEADO" id="BB9EDD09-472C-A544-2535-68FBDE280373">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<segment>2AC1C294-A223-2E64-2D76-B17BD11C3DDD</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+<existingIndex>8772D7AE-95AC-C1C9-4F0E-04B597E56BC1</existingIndex>
+<indexSegment>2AC1C294-A223-2E64-2D76-B17BD11C3DDD</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="UQ_EMPLEADO_RUT" id="B5107EA1-5A48-E8B4-364F-FF99660F52EE">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<segment>2AC1C294-A223-2E64-2D76-B17BD11C3DDD</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+<existingIndex>7D0D74B7-15A9-CD57-ECD0-A0EF55D9DAAF</existingIndex>
+<indexSegment>2AC1C294-A223-2E64-2D76-B17BD11C3DDD</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

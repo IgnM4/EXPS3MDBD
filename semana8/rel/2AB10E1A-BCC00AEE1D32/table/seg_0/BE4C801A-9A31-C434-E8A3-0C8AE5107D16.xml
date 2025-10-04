@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BE4C801A-9A31-C434-E8A3-0C8AE5107D16" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="SALUD">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>SALUD</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>2F2562C1-1497-1C93-BBBF-CD04077E9BE2</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_SALUD" id="F537FDB3-7AA7-34F0-EF52-FCEFD009CE3C">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>SALUD</sourceObjSchema>
+<sourceObjName>ID_SALUD</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>FC5089B2-A399-06F9-A831-30FAF94B1DE6</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,4,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOM_SALUD" id="D16AE760-8630-4C0B-2A1A-CFE77B22FD15">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>SALUD</sourceObjSchema>
+<sourceObjName>NOM_SALUD</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>1371F57B-9DE6-3423-4B09-2E514C246AE8</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 BYTE</dataTypeSize>
+<ownDataTypeParameters>60 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="946F6DC3-A968-5DCE-AD81-CA26FDBAB49C" name="PK_SALUD">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_SALUD</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>6631E0C5-174E-2954-3717-5A88689C7295</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F537FDB3-7AA7-34F0-EF52-FCEFD009CE3C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="61FB7427-AF7A-B6F6-7FBC-996F531F25BF" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="PK_SALUD">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_SALUD</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>C3A72197-5C57-A7A3-4C4F-E0822AA5D379</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F537FDB3-7AA7-34F0-EF52-FCEFD009CE3C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,121 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="PRODUCTO" directorySegmentName="seg_0" id="3F2C7FD0-209B-C794-903D-E8F9A5D6AD80">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>B3CCD5C3-699C-148E-B249-FDA08FE432B9</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="COD_PROVEEDOR" id="02912372-C8D8-4D00-5915-C3DCC601716D">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ORIGEN_NACIONAL" id="08A209A7-7838-431A-7C1B-0700D0759135">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<defaultValue>&apos;S&apos;</defaultValue>
+</ColumnProxy>
+<ColumnProxy name="NOMBRE_PRODUCTO" id="4B09CE10-3FFC-6E4D-B498-B2F641121297">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PRECIO_UNITARIO" id="50248B64-11BC-82C3-6C75-7173145107D1">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COD_CATEGORIA" id="50606B8E-5F12-7126-66C8-EBB2AE31EB98">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ACTIVO" id="92A765AD-F96A-B0C4-C7D5-1F0D34E19B1F">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<defaultValue>&apos;S&apos;</defaultValue>
+</ColumnProxy>
+<ColumnProxy name="STOCK_MINIMO" id="9A7059AB-1721-7139-E4B0-579063C75013">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<defaultValue>0</defaultValue>
+</ColumnProxy>
+<ColumnProxy name="ID_PRODUCTO" id="B99C5791-90D2-F4F1-31EC-96162C03E31B">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COD_MARCA" id="EB233430-0F67-D75D-49E8-DE2C570CFDBA">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_PROD_MARCA" id="785D26F0-F665-A367-4FEA-4C3875EC189F">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<segment>06EC9495-BEE1-0D7A-4914-54D158445EF4</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_PRODUCTO" id="96E35289-1366-EE97-56CD-2E82C19C0638">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<segment>06EC9495-BEE1-0D7A-4914-54D158445EF4</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_PROD_CATEGORIA" id="9745C205-ABFE-2CFE-B905-818BD8D0423D">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+<segment>06EC9495-BEE1-0D7A-4914-54D158445EF4</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_PRODUCTO_CATEGORIA" id="31911146-17BC-602C-C5C7-12FC46CE0DEA">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_PRODUCTO_MARCA" id="7ED66913-02FD-7A71-FEF7-6F57A92CF7B9">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_PRODUCTO_PROVEEDOR" id="AF9D8560-51AF-D4E9-8056-574680F05AD7">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_PRODUCTO" id="F2DDA5B9-AB54-93EE-3F55-AE1DC085E8B4">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<segment>06EC9495-BEE1-0D7A-4914-54D158445EF4</segment>
+<tableSpace>304969B1-10BB-D3A8-CEC0-342E37651F8C</tableSpace>
+<existingIndex>96E35289-1366-EE97-56CD-2E82C19C0638</existingIndex>
+<indexSegment>06EC9495-BEE1-0D7A-4914-54D158445EF4</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

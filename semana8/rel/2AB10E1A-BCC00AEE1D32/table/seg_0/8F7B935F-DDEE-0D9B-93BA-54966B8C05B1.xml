@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8F7B935F-DDEE-0D9B-93BA-54966B8C05B1" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="AFP">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>AFP</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>C9D7F6B2-268E-D738-8C17-B4F7069E66A5</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_AFP" id="86D32A66-3607-4E4C-2315-B6480FF93EA0">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>AFP</sourceObjSchema>
+<sourceObjName>ID_AFP</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>75601BB2-F992-7C09-CB72-314AA61B7F39</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,5,0</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementStartWith>210</autoIncrementStartWith>
+<autoIncrementIncrementBy>6</autoIncrementIncrementBy>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="NOM_AFP" id="DB19447E-6760-06C8-42E5-88A933460AA0">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>AFP</sourceObjSchema>
+<sourceObjName>NOM_AFP</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>3CBC41CE-6B48-A7ED-6275-25E03929C43A</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EF07B278-377C-69B3-DD67-C3394A92F1F5" name="PK_AFP">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_AFP</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>7F996094-826E-2874-1478-64A14A9F4D3E</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="86D32A66-3607-4E4C-2315-B6480FF93EA0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4CCD0D0A-3CC7-996B-AD7C-40B8EF9D00C9" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="PK_AFP">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_AFP</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>61551678-5117-58A7-599D-15C80D1A9D01</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="86D32A66-3607-4E4C-2315-B6480FF93EA0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

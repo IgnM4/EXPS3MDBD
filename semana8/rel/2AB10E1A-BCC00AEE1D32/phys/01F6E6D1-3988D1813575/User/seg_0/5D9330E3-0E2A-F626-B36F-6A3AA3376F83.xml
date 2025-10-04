@@ -1,0 +1,9 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<UserOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UserOraclev10g" name="PRY2204_S8" directorySegmentName="seg_0" id="5D9330E3-0E2A-F626-B36F-6A3AA3376F83">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjName>PRY2204_S8</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:13 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<schemaObject>164723FC-4C33-DAFA-99AF-50BB5D02270C</schemaObject>
+</UserOraclev10g>

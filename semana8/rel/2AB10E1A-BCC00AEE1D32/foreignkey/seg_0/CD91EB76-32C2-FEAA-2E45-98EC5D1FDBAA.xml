@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="CD91EB76-32C2-FEAA-2E45-98EC5D1FDBAA" containerWithKeyObject="D3F0B07F-B5FE-8EFC-D4AD-B2430E62260E" localFKIndex="5570ADB5-CDFF-98E8-3A9D-44A4F3398946" name="FK_COMUNA_REGION">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>FK_COMUNA_REGION</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>29AC428A-830A-4500-F658-4D06F24BA91A</importedID>
+<referredTableLongName>PRY2204_S8.REGION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>66A72766-7DFF-5F32-2128-DDCD9F86C494</referredTableID>
+<keyObject>CDBA971C-909A-374E-ACB8-BB0EBA77B352</keyObject>
+<referredKeyID>CDBA971C-909A-374E-ACB8-BB0EBA77B352</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_REGION</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

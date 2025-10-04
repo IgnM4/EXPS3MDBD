@@ -1,0 +1,366 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="82D8DB54-8460-B2DA-767A-94137E18DBDE" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="EMPLEADO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>EMPLEADO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>8D73D0ED-5E59-0A09-7043-9625CB6204E0</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_EMPLEADO" id="C5E40752-4506-F5EE-8BBE-B84C27766912">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>EMPLEADO</sourceObjSchema>
+<sourceObjName>ID_EMPLEADO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>CB41F58D-2357-8537-EDEA-84C85E7DF466</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,6,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RUT_EMPLEADO" id="01B118E0-C770-81A6-46C5-64321E1DB8D3">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>EMPLEADO</sourceObjSchema>
+<sourceObjName>RUT_EMPLEADO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>5E60B53A-9AF1-94E3-854D-98A2FBC431DD</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 BYTE</dataTypeSize>
+<ownDataTypeParameters>12 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOMBRE_EMPLEADO" id="85052B2C-F652-6891-BFDC-0E6F18C80C9C">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>EMPLEADO</sourceObjSchema>
+<sourceObjName>NOMBRE_EMPLEADO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>2DF30DDA-CD41-B656-2100-C181495AEE11</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40 BYTE</dataTypeSize>
+<ownDataTypeParameters>40 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="APELLIDO_PATERNO" id="630A5CC2-3A34-84C6-F071-10162DCAE7DB">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>EMPLEADO</sourceObjSchema>
+<sourceObjName>APELLIDO_PATERNO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>FD3A0AA5-26B5-646B-1872-C4339D4C40D1</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40 BYTE</dataTypeSize>
+<ownDataTypeParameters>40 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="APELLIDO_MATERNO" id="5D60CD7B-1BAD-E8D7-9F62-D12CB8A12E55">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>EMPLEADO</sourceObjSchema>
+<sourceObjName>APELLIDO_MATERNO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>416582CA-E938-673B-1D4A-FFBA6253CCD9</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40 BYTE</dataTypeSize>
+<ownDataTypeParameters>40 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_CONTRATACION" id="1AA828A2-F2B7-6114-03DD-AAB40C625D57">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>EMPLEADO</sourceObjSchema>
+<sourceObjName>FECHA_CONTRATACION</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>203BF429-B32F-DAE1-4034-3784A8A56775</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SUELDO_BASE" id="24978B48-7DA3-E480-CF49-13595FC11025">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>EMPLEADO</sourceObjSchema>
+<sourceObjName>SUELDO_BASE</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>8EF25B89-B306-F738-6DA0-49049BAD71E2</importedID>
+<constraintName>CK_EMPLEADO_SUELDO_MIN</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="sueldo_base &gt;= 400000"/>
+<implementationDef dbType="Oracle Database 21c" definition="sueldo_base &gt;= 400000"/>
+</checkConstraint>
+<ownDataTypeParameters>,10,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="BONO_JEFATURA" id="45CADFA0-1793-EFC3-AD16-362999607C3B">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>EMPLEADO</sourceObjSchema>
+<sourceObjName>BONO_JEFATURA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>4CBA585A-8458-42D5-CD71-1AC6BC4A8DD9</importedID>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,10,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ACTIVO" id="5843BAB9-873E-CF91-8626-135834B64863">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>EMPLEADO</sourceObjSchema>
+<sourceObjName>ACTIVO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>6E0A83CB-5B21-6C8B-6074-68A86BD5604B</importedID>
+<constraintName>CK_EMPLEADO_ACTIVO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;N&apos;" description=""/>
+<valueDef value="&apos;S&apos;" description=""/>
+</listOfValues>
+<defaultValue>&apos;S&apos;</defaultValue>
+<ownDataTypeParameters>1 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO_EMPLEADO" id="EA1052C7-346F-A3C1-B0B1-207744806FE0">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>EMPLEADO</sourceObjSchema>
+<sourceObjName>TIPO_EMPLEADO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>11EBB15B-953F-931C-4666-DD1B0570B242</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COD_EMPLEADO" id="61D0357B-FB9B-749B-4887-615BC8455C84">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>EMPLEADO</sourceObjSchema>
+<sourceObjName>COD_EMPLEADO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>B72B7F4A-35DD-DA09-D28D-457C05E0A04F</importedID>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,6,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C3C58D7A-5F8A-7396-B9E0-01552F494248" referredColumn="C5E40752-4506-F5EE-8BBE-B84C27766912"/>
+</associations>
+</Column>
+<Column name="COD_SALUD" id="3243DEA6-2A39-C5FC-007E-6D56D7D0A125">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>EMPLEADO</sourceObjSchema>
+<sourceObjName>COD_SALUD</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>CBBBAE91-8485-DC49-7B76-4517C5991C6D</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,4,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9BE77FE6-DD6A-35EB-9F7F-0A0B76989C43" referredColumn="F537FDB3-7AA7-34F0-EF52-FCEFD009CE3C"/>
+</associations>
+</Column>
+<Column name="COD_AFP" id="CA046E4B-5C3E-7BE4-2261-A8F7AD58D415">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>EMPLEADO</sourceObjSchema>
+<sourceObjName>COD_AFP</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>FA9E3447-EDF9-F95D-572D-7D7D64B7660A</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,5,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B69F7B45-C8CA-5ADF-6EC1-DD78279C686A" referredColumn="86D32A66-3607-4E4C-2315-B6480FF93EA0"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BB9EDD09-472C-A544-2535-68FBDE280373" name="PK_EMPLEADO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_EMPLEADO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>B1B3E4B8-4A3C-D786-328D-AB7EEDFDED09</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C5E40752-4506-F5EE-8BBE-B84C27766912"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B5107EA1-5A48-E8B4-364F-FF99660F52EE" name="UQ_EMPLEADO_RUT">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>UQ_EMPLEADO_RUT</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>024EA07D-E0A2-9239-BCC6-5487730EFCB2</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="01B118E0-C770-81A6-46C5-64321E1DB8D3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2C5E1412-8D8E-A72F-8BA7-0AAC89750299" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="IX_EMP_AFP">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>IX_EMP_AFP</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>1E87F6BE-1A17-8537-2497-EA2D4656E374</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CA046E4B-5C3E-7BE4-2261-A8F7AD58D415"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0C9C18F6-2C93-577A-9F68-2CC9669B649B" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="IX_EMP_JEFE">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>IX_EMP_JEFE</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>7DBF863E-4F3F-D5F8-344F-3322F65438A7</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="61D0357B-FB9B-749B-4887-615BC8455C84"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E5BD52CE-7B3A-0679-B200-3308EBB6B26E" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="IX_EMP_SALUD">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>IX_EMP_SALUD</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>FF77A137-600D-E883-DC85-6CC9EA699E38</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3243DEA6-2A39-C5FC-007E-6D56D7D0A125"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8772D7AE-95AC-C1C9-4F0E-04B597E56BC1" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="PK_EMPLEADO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_EMPLEADO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>C49F925E-EEC8-0038-5C4A-318DF1AED84B</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C5E40752-4506-F5EE-8BBE-B84C27766912"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7D0D74B7-15A9-CD57-ECD0-A0EF55D9DAAF" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="UQ_EMPLEADO_RUT">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>UQ_EMPLEADO_RUT</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>368306A4-ECB8-23B4-0571-57E19A37EB81</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="01B118E0-C770-81A6-46C5-64321E1DB8D3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="427EA205-EA83-B699-1711-240A05C50BFF" name="FK_EMPLEADO_AFP">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CA046E4B-5C3E-7BE4-2261-A8F7AD58D415"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="812CEE66-7043-4D80-67FC-5E9102A240DE" name="FK_EMPLEADO_JEFE">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="61D0357B-FB9B-749B-4887-615BC8455C84"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D8216676-DC7B-5544-8FB0-696B4DBF6272" name="FK_EMPLEADO_SALUD">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3243DEA6-2A39-C5FC-007E-6D56D7D0A125"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

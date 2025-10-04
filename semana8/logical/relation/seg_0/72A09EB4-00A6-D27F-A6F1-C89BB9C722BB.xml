@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_DV_PRODUCTO" directorySegmentName="seg_0" id="72A09EB4-00A6-D27F-A6F1-C89BB9C722BB">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:51 UTC</createdTime>
+<generatorID>EF2620F8-85D6-0DDF-A85F-0A59419D65BE</generatorID>
+<ownerDesignName>semana8</ownerDesignName>
+<engineerTo>
+<item key="2AB10E1A-768C-1718-17A1-BCC00AEE1D32" value="true"/>
+</engineerTo>
+<sourcePk>1F0C86DE-163F-14BB-4E26-73A02966BF79</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>0216298B-7F9B-FC48-CF61-19F5EAEF182E</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A8F4049C-9CBA-EC68-772C-0CA5C32C3869</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

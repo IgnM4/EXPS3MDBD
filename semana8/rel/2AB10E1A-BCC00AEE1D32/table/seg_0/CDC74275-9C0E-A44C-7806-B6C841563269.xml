@@ -1,0 +1,105 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CDC74275-9C0E-A44C-7806-B6C841563269" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="MARCA">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>MARCA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>7C5756F5-AD1B-A2D4-AB4A-BD1811D7D9EE</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_MARCA" id="76C3F622-CB5C-DFB4-2E0C-E012A695A322">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>MARCA</sourceObjSchema>
+<sourceObjName>ID_MARCA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>2EC05E31-DE3B-2EBE-0D89-8B69D0042858</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,3,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOMBRE_MARCA" id="0CC4DE39-3E6A-A5C2-3FD7-1E025C98FBDF">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>MARCA</sourceObjSchema>
+<sourceObjName>NOMBRE_MARCA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>A146A2DE-A045-AC46-D291-95F747A49B81</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 BYTE</dataTypeSize>
+<ownDataTypeParameters>50 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7AC26F28-4CE9-5F1E-2CF6-BE237243AB1D" name="PK_MARCA">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_MARCA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>62766E77-0CB6-AC70-A14C-B08FF96FE6F5</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="76C3F622-CB5C-DFB4-2E0C-E012A695A322"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AABA26A9-9F71-B201-D5D2-4C705E280C41" name="UN_MARCA_NOMBRE">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>UN_MARCA_NOMBRE</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>FCB9CA28-67EA-50C9-4034-9BD3A2024AAC</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0CC4DE39-3E6A-A5C2-3FD7-1E025C98FBDF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="27DA5C49-FA47-5D49-7FAB-8A8820180130" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="PK_MARCA">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_MARCA</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>EE226645-3B59-EF14-C097-9DA89CCEDEE6</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="76C3F622-CB5C-DFB4-2E0C-E012A695A322"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="840AD1E2-10FF-F4E1-0D48-B41B97562013" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="UN_MARCA_NOMBRE">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>UN_MARCA_NOMBRE</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>A9105FAD-509A-4E23-6390-81FAA0FE4F86</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0CC4DE39-3E6A-A5C2-3FD7-1E025C98FBDF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

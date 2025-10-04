@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="92AD4D30-7EF2-F07A-13E1-399350E88E31" containerWithKeyObject="733246A9-1012-B5A4-0B06-E33D5F11BCC1" localFKIndex="8F8C0B2A-FB6A-081D-7C9C-F2C60E0E330B" name="FK_VENDEDOR_EMPLEADO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>FK_VENDEDOR_EMPLEADO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>E2BAC0BE-EBC7-858B-9907-0CA7E887E693</importedID>
+<referredTableLongName>PRY2204_S8.EMPLEADO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>82D8DB54-8460-B2DA-767A-94137E18DBDE</referredTableID>
+<keyObject>BB9EDD09-472C-A544-2535-68FBDE280373</keyObject>
+<referredKeyID>BB9EDD09-472C-A544-2535-68FBDE280373</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_EMPLEADO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6522795B-1BEB-12EA-70AE-D378A8FF39DD" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="MEDIO_PAGO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>MEDIO_PAGO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>D265CC76-5AE1-7B8A-8CC7-27774F2B7F9D</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_MPAGO" id="49848E33-27C1-4DF5-F0D2-0D21D6440F4B">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>MEDIO_PAGO</sourceObjSchema>
+<sourceObjName>ID_MPAGO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>EF4E318C-6CBE-5236-EC2B-D6EDC2E06E42</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,3,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOMBRE_MPAGO" id="2735AFAF-BA1C-F997-DC7A-BFD4FFD1E4AB">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>MEDIO_PAGO</sourceObjSchema>
+<sourceObjName>NOMBRE_MPAGO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>51CDA03A-C7D6-3C28-7D82-885CB2ED08F7</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 BYTE</dataTypeSize>
+<ownDataTypeParameters>50 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="583D2295-9FC7-C398-551A-4CB2CB996877" name="PK_MEDIO_PAGO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_MEDIO_PAGO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>577DAAAF-C4D5-349B-06CD-C9F60CFBC4C3</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="49848E33-27C1-4DF5-F0D2-0D21D6440F4B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E2880AD1-3BC6-9CA0-255D-9C46BD913C78" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="PK_MEDIO_PAGO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_MEDIO_PAGO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>5758AE32-8698-2832-2BF0-92AA6A3B7B2A</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="49848E33-27C1-4DF5-F0D2-0D21D6440F4B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

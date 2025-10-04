@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_COMUNA_REGION" directorySegmentName="seg_0" id="121C4E5A-105D-879E-94BD-03AF1544C8AE">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:51 UTC</createdTime>
+<generatorID>CD91EB76-32C2-FEAA-2E45-98EC5D1FDBAA</generatorID>
+<ownerDesignName>semana8</ownerDesignName>
+<engineerTo>
+<item key="2AB10E1A-768C-1718-17A1-BCC00AEE1D32" value="true"/>
+</engineerTo>
+<sourcePk>0896CC4E-C466-BA9E-C638-35C2847A242B</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B03710E8-8712-1192-5D60-DA4A4E3D78EE</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>504F2BF3-4E92-CA4D-50EA-798E3F3C7C5D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_VENTA_MEDIO_PAGO" directorySegmentName="seg_0" id="9FE4FF86-0841-F017-99F9-FD6F624F6DA2">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:51 UTC</createdTime>
+<generatorID>AD83C0C8-88F7-B2D0-7C92-1EDF46CFA847</generatorID>
+<ownerDesignName>semana8</ownerDesignName>
+<engineerTo>
+<item key="2AB10E1A-768C-1718-17A1-BCC00AEE1D32" value="true"/>
+</engineerTo>
+<sourcePk>478AF699-EA98-744D-BC96-B3E4516F1390</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>37BC25D1-AADC-CDE0-670D-9FD5BC2666D1</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>9F65610F-0390-353D-EAE1-C5A6A8E65C8D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

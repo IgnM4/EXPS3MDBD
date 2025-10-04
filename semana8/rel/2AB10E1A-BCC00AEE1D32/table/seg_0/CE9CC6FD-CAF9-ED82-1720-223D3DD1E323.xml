@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CE9CC6FD-CAF9-ED82-1720-223D3DD1E323" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="ADMINISTRATIVO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>ADMINISTRATIVO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>5A69FE63-FCE8-7E66-F083-4EAB19763AE9</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_EMPLEADO" id="2FA9F642-2F3F-597C-A2BB-EB7DCFD28AA2">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>ADMINISTRATIVO</sourceObjSchema>
+<sourceObjName>ID_EMPLEADO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>57128A0A-2F7F-66C5-0D63-4CA084EFEA0D</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,6,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DE6E0223-884D-7311-D778-81684AE137BC" referredColumn="C5E40752-4506-F5EE-8BBE-B84C27766912"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BBAAA5AF-156B-75ED-7524-2233741FA980" name="PK_ADMINISTRATIVO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_ADMINISTRATIVO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>64B74703-1DA6-77A7-51ED-BBDA633A39A4</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2FA9F642-2F3F-597C-A2BB-EB7DCFD28AA2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="892CEDC9-8D9D-17DB-6727-C71D7E2373E7" schemaObject="164723FC-4C33-DAFA-99AF-50BB5D02270C" name="PK_ADMINISTRATIVO">
+<sourceConnName>PRY2204_S8</sourceConnName>
+<sourceObjSchema>PRY2204_S8</sourceObjSchema>
+<sourceObjName>PK_ADMINISTRATIVO</sourceObjName>
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<importedID>EE2105C7-923E-C8EB-7C7D-2DE91FD7B63B</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2FA9F642-2F3F-597C-A2BB-EB7DCFD28AA2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="99D1FF88-FA98-2A75-F18D-58A34EF985E2" name="FK_ADMIN_EMPLEADO">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:32 UTC</createdTime>
+<ownerDesignName>semana8</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2FA9F642-2F3F-597C-A2BB-EB7DCFD28AA2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

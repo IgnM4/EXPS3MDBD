@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_VENDEDOR_EMPLEADO" directorySegmentName="seg_0" id="C60FB6F8-A48F-7B24-A57E-A509A15AAACA">
+<createdBy>ignac</createdBy>
+<createdTime>2025-10-04 01:43:51 UTC</createdTime>
+<generatorID>92AD4D30-7EF2-F07A-13E1-399350E88E31</generatorID>
+<ownerDesignName>semana8</ownerDesignName>
+<engineerTo>
+<item key="2AB10E1A-768C-1718-17A1-BCC00AEE1D32" value="true"/>
+</engineerTo>
+<sourcePk>7A81B02B-B948-2FFA-C984-D5E2B086AC27</sourcePk>
+<dominantRole>2FEDABE4-B356-1DB9-1969-08624228DCCE</dominantRole>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>2FEDABE4-B356-1DB9-1969-08624228DCCE</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>F63C734C-6D90-9A03-3777-BD66A64B1676</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
